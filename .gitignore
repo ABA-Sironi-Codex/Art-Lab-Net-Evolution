@@ -1,0 +1,14 @@
+# File di sistema e temporanei
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.tmp
+
+# Protezione: nessun file gestionale o interno in questo repo pubblico
+*Timesheet*
+*timesheet*
+*DATABASE*
+*ISCRITTI*
+*Candidatura*
+*incarico*
