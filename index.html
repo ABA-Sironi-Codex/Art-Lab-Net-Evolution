@@ -3,120 +3,343 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Art Lab Net Evolution — Risorse per le imprese | ABA Sironi Sassari</title>
-  <meta name="description" content="Dispense, slide, guide pratiche e materiali delle giornate Art Lab Net Evolution (ALE) del Centro Risorse ArtLab — Accademia di Belle Arti Mario Sironi di Sassari.">
+  <title>Art Lab Net Evolution (ALE) — Risorse per le imprese | ABA Sironi Sassari</title>
+  <meta name="description" content="Risorse, dispense, programma e guide pratiche del progetto Art Lab Net Evolution (ALE) — Centro Risorse ArtLab, Accademia di Belle Arti Mario Sironi di Sassari. Coordinamento Pietro Pirino; docenti Marcello Cualbu (3D e prototipazione) e Davide Riboli (AI e Second Brain Aziendale).">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <meta name="author" content="Accademia di Belle Arti Mario Sironi di Sassari — Pietro Pirino, Marcello Cualbu, Davide Riboli">
+  <link rel="canonical" href="https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="Art Lab Net Evolution — ABA Sironi Sassari">
+  <meta property="og:title" content="Art Lab Net Evolution (ALE) — Risorse per le imprese artigiane">
+  <meta property="og:description" content="Dispense, programma e materiali delle giornate ArtLab (10 dicembre 2026 e 18 gennaio 2027) a cura di Pietro Pirino, Marcello Cualbu e Davide Riboli — Accademia di Belle Arti Mario Sironi di Sassari.">
+  <meta property="og:url" content="https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Art Lab Net Evolution (ALE) — Risorse per le imprese | ABA Sironi">
+  <meta name="twitter:description" content="Programmi, dispense 3D e prototipazione (Marcello Cualbu) e AI / Second Brain Aziendale (Davide Riboli), coordinamento Pietro Pirino — Interreg VI-A Marittimo.">
+
+  <!-- Fonts (display=swap per prestazioni mobile) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
+
+  <!-- Dati strutturati Schema.org (JSON-LD) per indicizzazione progetto, eventi e persone -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "EducationalOrganization",
+        "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#aba-sironi",
+        "name": "Accademia di Belle Arti \"Mario Sironi\" di Sassari — Centro Risorse ArtLab",
+        "url": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Sassari",
+          "addressRegion": "Sardegna",
+          "addressCountry": "IT"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#pietro-pirino",
+        "name": "Pietro Pirino",
+        "jobTitle": "Coordinatore del progetto Art Lab Net Evolution (ALE)",
+        "affiliation": { "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#aba-sironi" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#marcello-cualbu",
+        "name": "Marcello Cualbu",
+        "jobTitle": "Docente Laboratorio 3D, prototipazione e fabbricazione digitale",
+        "affiliation": { "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#aba-sironi" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#davide-riboli",
+        "name": "Davide Riboli",
+        "jobTitle": "Docente Intelligenza Artificiale applicata e Second Brain Aziendale",
+        "affiliation": { "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#aba-sironi" }
+      },
+      {
+        "@type": "Event",
+        "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#evento-10-dicembre-2026",
+        "name": "Art Lab Net Evolution — Dal pezzo alla scheda prodotto",
+        "startDate": "2026-12-10",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "location": {
+          "@type": "Place",
+          "name": "Centro Risorse ArtLab — Accademia di Belle Arti Mario Sironi",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Sassari",
+            "addressRegion": "Sardegna",
+            "addressCountry": "IT"
+          }
+        },
+        "description": "Incontro operativo per imprese di artigianato artistico, gastronomia e profumi: prodotti che si illuminano, si muovono e suonano, stampa 3D come attrezzo di bottega (Prof. Marcello Cualbu) e servizi alle imprese con Insight Risorse Umane.",
+        "organizer": { "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#aba-sironi" },
+        "performer": [
+          { "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#pietro-pirino" },
+          { "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#marcello-cualbu" }
+        ]
+      },
+      {
+        "@type": "Event",
+        "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#evento-18-gennaio-2027",
+        "name": "Art Lab Net Evolution — Clinica dei prototipi e Second Brain Aziendale",
+        "startDate": "2027-01-18",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "location": {
+          "@type": "Place",
+          "name": "Centro Risorse ArtLab — Accademia di Belle Arti Mario Sironi",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Sassari",
+            "addressRegion": "Sardegna",
+            "addressCountry": "IT"
+          }
+        },
+        "description": "Giornata applicativa dedicata alla clinica dei prototipi delle imprese partecipanti e alla dimostrazione pratica sulla costruzione del Second Brain Aziendale con l'Intelligenza Artificiale (Prof. Davide Riboli).",
+        "organizer": { "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#aba-sironi" },
+        "performer": [
+          { "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#pietro-pirino" },
+          { "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#davide-riboli" },
+          { "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#marcello-cualbu" }
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#webpage",
+        "url": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/",
+        "name": "Art Lab Net Evolution (ALE) — Risorse per le imprese | ABA Sironi Sassari",
+        "inLanguage": "it-IT",
+        "about": [
+          { "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#evento-10-dicembre-2026" },
+          { "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#evento-18-gennaio-2027" }
+        ],
+        "mentions": [
+          { "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#pietro-pirino" },
+          { "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#marcello-cualbu" },
+          { "@id": "https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/#davide-riboli" }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#contenuto">Vai al contenuto principale</a>
+
+  <!-- Barra istituzionale Interreg (pronta ad affiancare la barra loghi ufficiale in assets/loghi/) -->
+  <div class="eu-bar">
+    <div class="container eu-bar-inner">
+      <span><strong>Interreg VI-A Italia–Francia Marittimo 2021–2027</strong> · Cofinanziato dall'Unione Europea (FESR)</span>
+      <span>Progetto ALE · IF Marittimo00298</span>
+    </div>
+  </div>
 
   <header class="site-header">
     <div class="container">
-      <!-- Barra loghi istituzionali: inserire in assets/loghi/ la barra ufficiale Interreg VI-A FESR + ABA Sironi -->
-      <div class="eu-strip" aria-label="Cofinanziamento Europeo">
-        <span class="eu-badge">Interreg VI-A Italia–Francia Marittimo 2021–2027 · FESR</span>
-        <span class="project-code">Progetto ALE · IF Marittimo00298</span>
-      </div>
-
       <p class="eyebrow">Accademia di Belle Arti "Mario Sironi" di Sassari · Centro Risorse ArtLab</p>
       <h1>Art Lab Net Evolution</h1>
       <p class="subtitle">
-        Risorse, dispense, guide pratiche e materiali operativi delle giornate dedicate alle imprese di
+        Programmi, dispense, esempi pratici e risorse operative delle giornate dedicate alle imprese di
         <strong>artigianato artistico</strong>, <strong>agroalimentare tipico</strong> e <strong>profumi e cosmesi</strong>.
       </p>
+      <nav class="hero-nav" aria-label="Accesso rapido alle giornate">
+        <a class="hero-pill hero-pill-primary" href="#evento-10-dicembre">10 dicembre 2026 · 3D e Prototipazione</a>
+        <a class="hero-pill hero-pill-ghost" href="#evento-18-gennaio">18 gennaio 2027 · Second Brain AI</a>
+        <a class="hero-pill hero-pill-ghost" href="#team">Coordinamento e Docenti</a>
+      </nav>
     </div>
   </header>
 
-  <main class="container">
+  <main id="contenuto" class="container">
 
-    <section class="intro-box" aria-labelledby="come-usare">
-      <h2 id="come-usare">Come usare questa pagina</h2>
+    <section class="intro-box" aria-label="Settori e aggiornamento materiali">
       <p>
-        Qui trovi tutti i materiali degli incontri del Centro Risorse ArtLab, organizzati per giornata e per modulo.
-        La pagina viene aggiornata progressivamente prima e dopo ciascun evento: puoi salvarla tra i preferiti
-        o tornare qui in qualsiasi momento inquadrando il QR code.
+        Questa pagina raccoglie in un unico posto tutti i materiali degli incontri del <strong>Centro Risorse ArtLab</strong>.
+        I contenuti vengono aggiornati prima e dopo ciascuna giornata: puoi salvarla tra i preferiti o riaprirla dal QR code.
       </p>
+      <div class="sectors-tags" aria-label="Settori coinvolti">
+        <span class="sector-tag">Mestieri d'arte</span>
+        <span class="sector-tag">Agroalimentare</span>
+        <span class="sector-tag">Profumi e cosmesi</span>
+      </div>
     </section>
 
-    <section class="events-grid" aria-label="Giornate e materiali">
+    <section class="section-block" aria-labelledby="titolo-giornate">
+      <div class="section-head">
+        <span class="section-kicker">Calendario e materiali</span>
+        <h2 id="titolo-giornate">Le due giornate con le imprese</h2>
+      </div>
 
-      <!-- EVENTO 1 -->
-      <article class="card">
-        <div class="card-top">
-          <span class="date-pill">Giovedì 10 dicembre 2026</span>
-          <span class="status-pill status-upcoming">Materiali in arrivo</span>
-        </div>
-        <h2>1. Dal pezzo alla scheda prodotto</h2>
-        <p class="card-desc">
-          Presentazione del Centro Risorse ArtLab, dimostrazione pratica su scansione e prototipazione 3D,
-          servizi di supporto alle imprese con Insight Risorse Umane e raccolta dei casi concreti per gennaio.
-        </p>
+      <div class="events-stack">
 
-        <div class="module-list">
-          <div class="module-item">
-            <div>
-              <h3>Laboratorio 3D e prototipazione</h3>
-              <p class="module-meta">Prof. Marcello Cualbu · Accademia Sironi</p>
+        <!-- EVENTO 1: 10 DICEMBRE 2026 -->
+        <article id="evento-10-dicembre" class="event-card">
+          <div class="card-meta">
+            <span class="date-pill">Giovedì 10 dicembre 2026</span>
+            <span class="status-pill status-live">Programma 3D disponibile</span>
+          </div>
+          <h3>1. Dal pezzo alla scheda prodotto</h3>
+          <p class="card-desc">
+            Incontro pratico pensato per artigiani che non usano tecnologie digitali: come dare luce, movimento e suono
+            ai manufatti con piccoli componenti da pochi euro e come usare la stampa 3D per costruire attrezzi su misura,
+            rifiniture e allestimenti da vetrina o fiera, insieme ai servizi alle imprese di Insight Risorse Umane.
+          </p>
+
+          <div class="agenda-box">
+            <div class="agenda-header">
+              <h4>Programma dell'intervento — Prof. Marcello Cualbu</h4>
+              <span class="agenda-duration">Durata: 60 minuti</span>
             </div>
-            <a class="btn btn-secondary" href="https://github.com/ABA-Sironi-Codex/Art-Lab-Net-Evolution/tree/main/01-evento-10-dicembre/modulo-3d-cualbu">
-              Apri cartella
-            </a>
+            <ul class="agenda-list">
+              <li>
+                <span class="agenda-time">15'</span>
+                <div><strong>Introduzione</strong>Il progetto in parole semplici e cosa possiamo costruire insieme in Accademia.</div>
+              </li>
+              <li>
+                <span class="agenda-time">20'</span>
+                <div><strong>Prodotti che si illuminano, si muovono, suonano</strong>LED, motorini, sensori e audio spiegati con oggetti in mano per arte, gastronomia e profumi.</div>
+              </li>
+              <li>
+                <span class="agenda-time">15'</span>
+                <div><strong>La stampa 3D come attrezzo di bottega</strong>Dime, sagome, guide su misura, rifiniture, espositori e modelli per stampi alimentari in silicone.</div>
+              </li>
+              <li>
+                <span class="agenda-time">10'</span>
+                <div><strong>Domande e come cominciare</strong>Dal primo incontro in laboratorio al prototipo concreto e alla piattaforma ARTISSIMO.</div>
+              </li>
+            </ul>
           </div>
 
-          <div class="module-item">
-            <div>
-              <h3>Servizi alle imprese e marketing</h3>
-              <p class="module-meta">Insight Risorse Umane Srl</p>
+          <div class="module-list">
+            <div class="module-item">
+              <div>
+                <h4>Laboratorio 3D e prototipazione</h4>
+                <p class="module-meta">Prof. Marcello Cualbu · Accademia di Belle Arti "Mario Sironi"</p>
+              </div>
+              <div class="module-actions">
+                <a class="btn btn-accent" href="01-evento-10-dicembre/modulo-3d-cualbu/programma.html">
+                  Leggi il programma completo
+                </a>
+                <a class="btn btn-outline" href="https://github.com/ABA-Sironi-Codex/Art-Lab-Net-Evolution/tree/main/01-evento-10-dicembre/modulo-3d-cualbu">
+                  Cartella materiali
+                </a>
+              </div>
             </div>
-            <a class="btn btn-secondary" href="https://github.com/ABA-Sironi-Codex/Art-Lab-Net-Evolution/tree/main/01-evento-10-dicembre/servizi-insight">
-              Apri cartella
-            </a>
-          </div>
-        </div>
-      </article>
 
-      <!-- EVENTO 2 -->
-      <article class="card card-accent">
-        <div class="card-top">
-          <span class="date-pill">Lunedì 18 gennaio 2027</span>
-          <span class="status-pill status-upcoming">Materiali in arrivo</span>
-        </div>
-        <h2>2. Clinica dei prototipi</h2>
-        <p class="card-desc">
-          Lavoro pratico sui casi delle aziende partecipanti e dimostrazione operativa sull'uso
-          dell'Intelligenza Artificiale per costruire un <strong>Second Brain Aziendale</strong> su misura per la propria impresa.
-        </p>
-
-        <div class="module-list">
-          <div class="module-item">
-            <div>
-              <h3>Second Brain Aziendale (AI pratica)</h3>
-              <p class="module-meta">Prof. Davide Riboli · Accademia Sironi</p>
+            <div class="module-item">
+              <div>
+                <h4>Servizi alle imprese e marketing</h4>
+                <p class="module-meta">Insight Risorse Umane Srl · Partner di progetto</p>
+              </div>
+              <div class="module-actions">
+                <a class="btn btn-secondary" href="https://github.com/ABA-Sironi-Codex/Art-Lab-Net-Evolution/tree/main/01-evento-10-dicembre/servizi-insight">
+                  Apri cartella materiali
+                </a>
+              </div>
             </div>
-            <a class="btn btn-secondary" href="https://github.com/ABA-Sironi-Codex/Art-Lab-Net-Evolution/tree/main/02-evento-18-gennaio/second-brain-riboli">
-              Apri cartella
-            </a>
           </div>
+        </article>
 
-          <div class="module-item">
-            <div>
-              <h3>Clinica dei prototipi e casi pilota</h3>
-              <p class="module-meta">Centro Risorse ArtLab · ABA Sironi</p>
+        <!-- EVENTO 2: 18 GENNAIO 2027 -->
+        <article id="evento-18-gennaio" class="event-card event-january">
+          <div class="card-meta">
+            <span class="date-pill">Lunedì 18 gennaio 2027</span>
+            <span class="status-pill status-upcoming">Materiali in preparazione</span>
+          </div>
+          <h3>2. Clinica dei prototipi e Second Brain Aziendale</h3>
+          <p class="card-desc">
+            Giornata applicativa dedicata ai casi concreti raccolti con le imprese e alla dimostrazione pratica
+            sulla costruzione di un <strong>Second Brain Aziendale</strong> con l'Intelligenza Artificiale: uno strumento
+            concreto per organizzare schede prodotto, archivi, preventivi, comunicazione e memoria operativa di bottega.
+          </p>
+
+          <div class="module-list">
+            <div class="module-item">
+              <div>
+                <h4>Second Brain Aziendale (AI pratica)</h4>
+                <p class="module-meta">Prof. Davide Riboli · Accademia di Belle Arti "Mario Sironi"</p>
+              </div>
+              <div class="module-actions">
+                <a class="btn btn-secondary" href="https://github.com/ABA-Sironi-Codex/Art-Lab-Net-Evolution/tree/main/02-evento-18-gennaio/second-brain-riboli">
+                  Apri cartella materiali
+                </a>
+              </div>
             </div>
-            <a class="btn btn-secondary" href="https://github.com/ABA-Sironi-Codex/Art-Lab-Net-Evolution/tree/main/02-evento-18-gennaio/clinica-prototipi">
-              Apri cartella
-            </a>
-          </div>
-        </div>
-      </article>
 
+            <div class="module-item">
+              <div>
+                <h4>Clinica dei prototipi e casi pilota</h4>
+                <p class="module-meta">Centro Risorse ArtLab · Accademia Sironi e Insight</p>
+              </div>
+              <div class="module-actions">
+                <a class="btn btn-secondary" href="https://github.com/ABA-Sironi-Codex/Art-Lab-Net-Evolution/tree/main/02-evento-18-gennaio/clinica-prototipi">
+                  Apri cartella materiali
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
     </section>
 
-    <section class="info-section" aria-labelledby="progetto-servizi">
-      <h2 id="progetto-servizi">Il progetto e i servizi gratuiti</h2>
+    <!-- COORDINAMENTO E DOCENTI (visibile + indicizzabile SEO) -->
+    <section id="team" class="section-block" aria-labelledby="titolo-team">
+      <div class="section-head">
+        <span class="section-kicker">Accademia di Belle Arti "Mario Sironi" di Sassari</span>
+        <h2 id="titolo-team">Coordinamento e Docenti</h2>
+      </div>
+
+      <div class="team-grid">
+        <article class="person-card">
+          <span class="person-role">Coordinamento</span>
+          <h3>Prof. Pietro Pirino</h3>
+          <p>
+            Coordinamento progettuale e scientifico del progetto <strong>Art Lab Net Evolution (ALE)</strong>
+            e del Centro Risorse ArtLab dell'Accademia Sironi di Sassari.
+          </p>
+        </article>
+
+        <article class="person-card">
+          <span class="person-role">3D e Prototipazione</span>
+          <h3>Prof. Marcello Cualbu</h3>
+          <p>
+            Responsabile del modulo di stampa 3D, elettronica semplice e prototipazione di bottega
+            per artigianato artistico, gastronomia e profumi (10 dicembre 2026).
+          </p>
+        </article>
+
+        <article class="person-card">
+          <span class="person-role">AI e Second Brain</span>
+          <h3>Prof. Davide Riboli</h3>
+          <p>
+            Responsabile della dimostrazione pratica sull'Intelligenza Artificiale applicata e sulla costruzione
+            del <em>Second Brain Aziendale</em> per le MPMI (18 gennaio 2027).
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROGETTO E ARCHIVIO -->
+    <section class="info-section" aria-labelledby="titolo-progetto">
+      <span class="section-kicker">Centro Risorse ArtLab</span>
+      <h2 id="titolo-progetto">Il progetto e i servizi gratuiti</h2>
       <p>
         <strong>Art Lab Net Evolution (ALE)</strong> consolida la rete transfrontaliera dei Centri Risorse ArtLab
         per accompagnare le micro, piccole e medie imprese nell'innovazione tecnologica, nella fabbricazione digitale,
-        nella prototipazione e nella valorizzazione dei prodotti tipici.
+        nella prototipazione e nella valorizzazione dei prodotti tipici, in collaborazione con <strong>Insight Risorse Umane Srl</strong>.
       </p>
       <div class="actions-row">
         <a class="btn btn-primary" href="https://github.com/ABA-Sironi-Codex/Art-Lab-Net-Evolution/tree/main/00-progetto-e-servizi">
@@ -141,6 +364,5 @@
       </p>
     </div>
   </footer>
-
 </body>
 </html>

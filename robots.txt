@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/sitemap.xml
