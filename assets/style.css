@@ -270,8 +270,9 @@ a.inst-link:hover {
 }
 
 /* Main Layout */
-main {
-  padding: 36px 0 64px;
+main.container {
+  padding-top: 36px;
+  padding-bottom: 42px;
 }
 
 .section-block {
