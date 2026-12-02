@@ -1,3 +1,5 @@
+![Interreg Marittimo IT-FR — Cofinanziato dall'Unione europea — Art Lab Net Evolution](./assets/loghi/interreg-ale-header.png)
+
 # Art Lab Net Evolution (ALE) — Risorse per le imprese
 
 **Accademia di Belle Arti "Mario Sironi" di Sassari — Centro Risorse ArtLab**  
@@ -24,5 +26,7 @@ Archivio pubblico di dispense, guide pratiche, slide, template e risorse operati
 - [`assets/`](./assets/) — Foglio di stile e loghi istituzionali (barra loghi Interreg VI-A Italia–Francia Marittimo FESR in inserimento).
 
 ---
+
+![Partner Art Lab Net Evolution](./assets/loghi/barra-partner-ale.png)
 
 *Progetto **Art Lab Net Evolution (ALE — IF Marittimo00298)** finanziato dal Programma Interreg VI-A Italia–Francia Marittimo 2021–2027 con il sostegno del Fondo Europeo di Sviluppo Regionale (FESR).*
