@@ -20,9 +20,8 @@ Archivio pubblico di dispense, guide pratiche, slide, template e risorse operati
 - [`01-evento-10-dicembre/`](./01-evento-10-dicembre/) — **10 dicembre 2026: *Dal pezzo alla scheda prodotto***
   - [`modulo-3d-cualbu/`](./01-evento-10-dicembre/modulo-3d-cualbu/) — Laboratorio 3D, scansione e prototipazione (Prof. Marcello Cualbu).
   - [`servizi-insight/`](./01-evento-10-dicembre/servizi-insight/) — Servizi di marketing, comunicazione e gestione d'impresa (Insight Risorse Umane Srl).
-- [`02-evento-18-gennaio/`](./02-evento-18-gennaio/) — **18 gennaio 2027: *Clinica dei prototipi***
-  - [`second-brain-riboli/`](./02-evento-18-gennaio/second-brain-riboli/) — Dimostrazione e guida pratica al *"Second Brain Aziendale"* con l'AI (Prof. Davide Riboli).
-  - [`clinica-prototipi/`](./02-evento-18-gennaio/clinica-prototipi/) — Casi applicativi, prototipi e materiali di chiusura.
+- [`02-evento-18-gennaio/`](./02-evento-18-gennaio/) — **18 gennaio 2027: *Second Brain Aziendale, Assistenti AI e Sistemi Agentici***
+  - [`second-brain-riboli/`](./02-evento-18-gennaio/second-brain-riboli/) — Materiali in via di definizione (Prof. Davide Riboli).
 - [`assets/`](./assets/) — Foglio di stile e loghi istituzionali (barra loghi Interreg VI-A Italia–Francia Marittimo FESR in inserimento).
 
 ---

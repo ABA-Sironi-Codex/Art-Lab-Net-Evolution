@@ -46,6 +46,33 @@ a {
   color: var(--navy);
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.site-header a.inst-link {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(255, 255, 255, 0.55);
+}
+
+.site-header a.inst-link:hover {
+  text-decoration-color: #ffffff;
+}
+
+a.inst-link {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-color: rgba(18, 41, 64, 0.35);
+}
+
+a.inst-link:hover {
+  color: var(--terracotta);
+  text-decoration-color: var(--terracotta);
+}
+
 .container {
   width: 100%;
   max-width: 980px;
@@ -87,9 +114,11 @@ a {
 
 .logo-interreg-main {
   display: block;
-  height: 56px;
+  max-height: 54px;
   width: auto;
   max-width: 100%;
+  height: auto;
+  object-fit: contain;
 }
 
 .project-badge-top {
@@ -103,32 +132,36 @@ a {
 }
 
 .footer-logos {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 14px;
+  display: block;
+  width: 100%;
+  text-align: center;
   padding-bottom: 20px;
   margin-bottom: 18px;
   border-bottom: 1px solid var(--border);
+  overflow: hidden;
 }
 
 .logo-partners-bar {
   display: block;
   width: 100%;
-  max-width: 820px;
+  max-width: 760px;
   height: auto;
+  margin: 0 auto 14px;
+  object-fit: contain;
 }
 
 .logo-slogan-bar {
   display: block;
   width: 100%;
-  max-width: 460px;
+  max-width: 420px;
   height: auto;
+  margin: 0 auto;
+  object-fit: contain;
 }
 
 @media (max-width: 560px) {
   .logo-interreg-main {
-    height: 44px;
+    max-height: 44px;
   }
 
   .logo-topbar-inner {
