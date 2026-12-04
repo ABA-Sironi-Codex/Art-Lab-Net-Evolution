@@ -1,5 +1,5 @@
-# Clinica dei prototipi — 18 gennaio 2027
+# Clinica live sulle imprese — 18 gennaio 2027
 
-Casi applicativi, schede e materiali di chiusura dell'incontro del **18 gennaio 2027** presso il Centro Risorse ArtLab.
+Casi applicativi, schede e materiali della sessione interattiva pomeridiana della giornata ***Memoria di bottega*** (18 gennaio 2027) presso il Centro Risorse ArtLab.
 
 *In pubblicazione.*
