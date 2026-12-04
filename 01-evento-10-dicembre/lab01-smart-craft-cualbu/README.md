@@ -7,10 +7,11 @@
 - **Ore 12:00–13:00 e 14:15–16:00** — **LAB 01 — Smart Craft & Electronics** (pausa pranzo 13:00–14:15, chiusura 16:00).
 
 ## Temi trattati
-Percorso pensato per artigiani che non usano tecnologie digitali, articolato in 4 moduli pratici:
+Percorso pensato per artigiani che non usano tecnologie digitali, articolato in 3 moduli pratici:
 1. **Introduzione** — Il progetto *Art Lab Net Evolution* in parole semplici e come lavorare insieme nel Centro Risorse ArtLab dell'Accademia.
 2. **Prodotti che si illuminano, si muovono, suonano** — Componenti semplici (LED, motorino lento, braccetto motorizzato, vibrazione, piccolo altoparlante, ventolina) ed esempi pratici per **Artigianato artistico**, **Agroalimentare** e **Cosmesi e profumi**.
-3. **La stampa 3D come attrezzo di bottega** — Dime, sagome, guide su misura, rifiniture, ricambi, espositori da vetrina/fiera e modelli per stampi alimentari in silicone.
-4. **Domande e come cominciare** — Dal primo incontro in laboratorio al prototipo concreto e alla valorizzazione con Insight e la piattaforma **ARTISSIMO**.
+3. **Domande e come cominciare** — Dal primo incontro in laboratorio al prototipo concreto e alla valorizzazione con Insight e la piattaforma **ARTISSIMO**.
+
+*(Per modellazione 3D, stampa 3D e prototipazione vedi il percorso parallelo **LAB 02 — AI & Digital Fabrication** del Prof. Pietro Pirino.)*
 
 *Slide e materiali aggiuntivi saranno pubblicati in questa cartella in occasione dell'incontro.*
