@@ -24,8 +24,7 @@ Archivio pubblico di programmi, dispense, guide pratiche, slide, template e riso
   - **LAB 02 — AI & Digital Fabrication** (Prof. Pietro Pirino) — *Materiali del laboratorio in aggiornamento.*
   - [`servizi-insight/`](./01-evento-10-dicembre/servizi-insight/) — Piattaforma **ARTISSIMO** (Maurizio Cavazzoni) e **Servizi per le imprese** (Antonio Solinas) — Insight Risorse Umane Srl.
 - [`02-evento-18-gennaio/`](./02-evento-18-gennaio/) — **Lunedì 18 gennaio 2027: *Memoria di bottega***
-  - [`second-brain-riboli/`](./02-evento-18-gennaio/second-brain-riboli/) — *Come trasformare listini, preventivi, quaderni e regole non scritte in un archivio intelligente (Second Brain) a supporto del lavoro quotidiano dell'impresa, senza codice, senza vincoli di piattaforma e nel pieno controllo dei propri dati* (Prof. Davide Riboli — programma e dispense in pubblicazione).
-  - [`clinica-prototipi/`](./02-evento-18-gennaio/clinica-prototipi/) — Clinica live sulle imprese presenti in sala.
+  - [`second-brain-riboli/`](./02-evento-18-gennaio/second-brain-riboli/) — *Come trasformare listini, preventivi, quaderni e regole non scritte in un archivio intelligente (Second Brain) a supporto del lavoro quotidiano dell'impresa, senza codice, senza vincoli di piattaforma e nel pieno controllo dei propri dati* (Prof. Davide Riboli — programma e materiali in via di definizione).
 - [`assets/`](./assets/) — Foglio di stile coordinato, copertina social `og-cover.png`, grafica `vaso-artlab.png` e loghi ufficiali Interreg VI-A Italia–Francia Marittimo (FESR) e partner ALE.
 
 ---
