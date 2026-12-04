@@ -520,7 +520,7 @@ main.container {
   align-items: center;
 }
 
-.contacts-bar a {
+.contacts-bar a:not(.btn) {
   font-weight: 600;
   color: var(--navy-deep);
   text-decoration: underline;
@@ -528,7 +528,7 @@ main.container {
   text-decoration-color: rgba(11, 36, 143, 0.35);
 }
 
-.contacts-bar a:hover {
+.contacts-bar a:not(.btn):hover {
   color: var(--terracotta);
   text-decoration-color: var(--terracotta);
 }

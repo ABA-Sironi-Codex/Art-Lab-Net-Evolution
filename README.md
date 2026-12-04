@@ -22,7 +22,7 @@ Archivio pubblico di programmi, dispense, guide pratiche, slide, template e riso
 - [`01-evento-10-dicembre/`](./01-evento-10-dicembre/) — **Giovedì 10 dicembre 2026 (ore 10:00–16:00): *Artigianato in evoluzione*** — *Nuove opportunità per imprese artigiane*
   - [`lab01-smart-craft-cualbu/`](./01-evento-10-dicembre/lab01-smart-craft-cualbu/) — Talk *Artigianato e tecnologie digitali* (10:30) e **LAB 01 — Smart Craft & Electronics** (Prof. Marcello Cualbu).
   - **LAB 02 — AI & Digital Fabrication** (Prof. Pietro Pirino) — *Materiali del laboratorio in aggiornamento.*
-  - [`servizi-insight/`](./01-evento-10-dicembre/servizi-insight/) — Piattaforma **ARTISSIMO** (Maurizio Cavazzoni) e **Servizi per le imprese** (Antonio Solinas) — Insight Risorse Umane Srl.
+  - [`servizi-insight/`](./01-evento-10-dicembre/servizi-insight/) — Piattaforma **ARTISSIMO** e **Servizi per le imprese** (Antonio Solinas) — Insight Risorse Umane Srl.
 - [`02-evento-18-gennaio/`](./02-evento-18-gennaio/) — **Lunedì 18 gennaio 2027: *Memoria di bottega***
   - [`memoria-di-bottega-riboli/`](./02-evento-18-gennaio/memoria-di-bottega-riboli/) — *Come trasformare listini, preventivi, quaderni e regole non scritte in un archivio intelligente (Second Brain) a supporto del lavoro quotidiano dell'impresa, senza codice, senza vincoli di piattaforma e nel pieno controllo dei propri dati* (Prof. Davide Riboli — programma e materiali in via di definizione).
 - [`assets/`](./assets/) — Foglio di stile coordinato, copertina social `og-cover.png`, grafica `vaso-artlab.png` e loghi ufficiali Interreg VI-A Italia–Francia Marittimo (FESR) e partner ALE.
