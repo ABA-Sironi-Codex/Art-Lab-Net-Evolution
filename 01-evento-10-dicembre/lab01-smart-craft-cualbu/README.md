@@ -1,6 +1,6 @@
 # LAB 01 — Smart Craft & Electronics · Prof. Marcello Cualbu (10 dicembre 2026)
 
-👉 **Versione leggibile da smartphone:** [programma.html](https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/01-evento-10-dicembre/modulo-3d-cualbu/programma.html)
+👉 **Versione leggibile da smartphone:** [programma.html](https://aba-sironi-codex.github.io/Art-Lab-Net-Evolution/01-evento-10-dicembre/lab01-smart-craft-cualbu/programma.html)
 
 ## Collocazione nella giornata *Artigianato in evoluzione* (10:00–16:00)
 - **Ore 10:30** — Talk mattutino *Artigianato e tecnologie digitali* (Prof. Marcello Cualbu, ABA Sironi).
