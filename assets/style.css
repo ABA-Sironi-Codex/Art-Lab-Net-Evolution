@@ -455,6 +455,12 @@ main.container {
   color: var(--sage);
 }
 
+.status-done {
+  background: var(--cobalt-soft);
+  color: var(--navy);
+  border: 1px solid #cdd9fb;
+}
+
 .status-upcoming {
   background: var(--bg-soft);
   color: var(--ink-soft);

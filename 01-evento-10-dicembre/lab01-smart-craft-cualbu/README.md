@@ -12,6 +12,6 @@ Percorso pensato per artigiani che non usano tecnologie digitali, articolato in 
 2. **Prodotti che si illuminano, si muovono, suonano** — Componenti semplici (LED, motorino lento, braccetto motorizzato, vibrazione, piccolo altoparlante, ventolina) ed esempi pratici per **Artigianato artistico**, **Agroalimentare** e **Cosmesi e profumi**.
 3. **Domande e come cominciare** — Dal primo incontro in laboratorio al prototipo concreto e alla valorizzazione con Insight e la piattaforma **ARTISSIMO**.
 
-*(Per modellazione 3D, stampa 3D e prototipazione vedi il percorso parallelo **LAB 02 — AI & Digital Fabrication** del Prof. Pietro Pirino.)*
+*(Per modellazione 3D, stampa 3D e prototipazione vedi il percorso parallelo [**LAB 02 — AI & Digital Fabrication**](../lab02-ai-digital-fabrication-pirino/) del Prof. Pietro Pirino.)*
 
-*Slide e materiali aggiuntivi saranno pubblicati in questa cartella in occasione dell'incontro.*
+*Ulteriori materiali del laboratorio saranno pubblicati qui appena disponibili.*

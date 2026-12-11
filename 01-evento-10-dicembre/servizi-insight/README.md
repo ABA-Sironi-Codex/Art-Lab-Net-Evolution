@@ -6,4 +6,4 @@ Materiali e schede informative a cura di **[Insight Risorse Umane Srl](https://w
 - **Ore 11:00** — *Presentazione della piattaforma ARTISSIMO* (Insight Risorse Umane).
 - **Ore 11:30** — *Servizi per le imprese* (Antonio Solinas).
 
-*Materiali in pubblicazione in occasione dell'incontro del 10 dicembre 2026.*
+*Materiali dell'incontro del 10 dicembre 2026 in aggiornamento.*
